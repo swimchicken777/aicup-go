@@ -1,0 +1,4 @@
+torch>=2.7      # CUDA 12.8 build for RTX 50-series
+numpy
+scipy
+numba

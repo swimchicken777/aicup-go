@@ -1,0 +1,9 @@
+cache/
+aicup2026-go-dataset/
+tests/*.csv
+*.pt
+*.npy
+*.npz
+*.log
+__pycache__/
+.venv/
